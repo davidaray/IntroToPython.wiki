@@ -14,6 +14,7 @@ KRAS – Involved in cell signaling pathways and frequently mutated in cancers.
 ACE – Codes for angiotensin-converting enzyme, important in blood pressure regulation.
 
 Write a short program in python to create a dictionary with all of this information. The user should be responsible for entering the information for each gene.
+
 For this assignment, I'm going to give you the steps. You need to figure out the syntax necessary to make the script work.
 
 1. Initiate an empty dictionary.
@@ -30,7 +31,9 @@ For this assignment, I'm going to give you the steps. You need to figure out the
 
 1. Print the dictionary and a description of it.
 
-Example code for all of these steps were include in the Week 2 lecture.
+Example code for all of these steps were include in the Week 2 lecture. 
+
+Save your code as 'dictionary.py'
 
 Upload your code to github for discussion at least 24 hours before next weeks's class. 
 
