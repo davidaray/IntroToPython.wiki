@@ -17,11 +17,17 @@ Write a short program in python to create a dictionary with all of this informat
 For this assignment, I'm going to give you the steps. You need to figure out the syntax necessary to make the script work.
 
 Step 1. Initiate an empty dictionary.
+
 Step 2. Initiate a while loop to allow for entering multiple items to the dictionary.
+
 Step 3. Generate an input request to determine if a input gene name.
-Step 4. Condition the entry. If 'exit', stop. Otherwise, ask for additional information
+
+Step 4. Condition the entry. If 'exit', stop. Otherwise, ask for additional information.
+
 Step 5. Generate an input request for additional information.
+
 Step 6. Add the new pair to the empty dictionary.
+
 Step 7. Print the dictionary and a description of it.
 
 Example code for all of these steps were include in the Week 2 lecture.
