@@ -37,6 +37,8 @@ Save your code as 'dictionary.py'
 
 Upload your code to github for discussion at least 24 hours before next weeks's class. 
 
+You will be asked to walk us through the code.
+
 >[!WARNING]  
 >Don't forget about indentation in while and if statements.
 
