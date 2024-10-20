@@ -14,4 +14,7 @@ Update the `gc_content.py` script to include the following functionalities:
 
 
 Hints:
+
 Be careful in your use of `float`, `int`, and `str`.
+
+Consider using `elif`. https://www.w3schools.com/python/gloss_python_elif.asp
