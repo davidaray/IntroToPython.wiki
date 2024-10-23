@@ -1,5 +1,19 @@
+This is the most difficult assignment yet.
+
+***
+
+You have two options:
+1. Work solo.
+1. Work as a pair with a fellow student.
+
+You will also have two weeks to work on this one with a troubleshooting class happening next week.
+
+***
+
+
 You will be provided with TE annotation files from multiple species' genome assemblies. Create a python script that will:
 1. Import each TE annotation file and convert it to a DataFrame
+
 Input file format.
 ```
    SW  perc perc perc  query      position in query           matching       repeat              position in  repeat
