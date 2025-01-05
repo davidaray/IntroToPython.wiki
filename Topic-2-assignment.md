@@ -35,7 +35,7 @@ Example code for all of these steps were include in the Week 2 lecture.
 
 Save your code as 'dictionary.py'
 
-Upload your code to github for discussion at least 24 hours before next weeks's class. 
+Upload your code to blackboard for discussion at least 24 hours before next weeks's class. 
 
 You will be asked to walk us through the code.
 
