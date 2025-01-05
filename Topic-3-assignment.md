@@ -46,5 +46,7 @@ Potential algorithm and helpful hints:
 
 6. Write out the lists to separate files, depending on the GC content.
 
+7. Upload your code to blackboard at least 24 hour prior to the next class.
+
 
 
