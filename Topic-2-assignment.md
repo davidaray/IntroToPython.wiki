@@ -37,6 +37,8 @@ Save your code as 'dictionary.py'
 
 Upload your code to blackboard for discussion at least 24 hours before next weeks's class. 
 
+Also upload your code to your github repository.
+
 You will be asked to walk us through the code.
 
 >[!WARNING]  
