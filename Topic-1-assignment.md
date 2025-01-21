@@ -1,4 +1,4 @@
-1. Create your github account, follow my account (davidaray), create repository named “Intro to Python”
+1. Create your github account and create repository named “Intro to Python”
 2. Create an HPCC account
 3. Install GlobalProtect VPN and ensure that you can connect from off campus
 4. Navigate to my directory: /lustre/scratch/daray/bat1kdatafreeze/final_assemblies and determine how many files are in that directory.
