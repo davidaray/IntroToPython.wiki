@@ -48,5 +48,7 @@ Potential algorithm and helpful hints:
 
 7. Upload your code to blackboard at least 24 hour prior to the next class.
 
+8. Also upload your code to your github repository.
+
 
 
