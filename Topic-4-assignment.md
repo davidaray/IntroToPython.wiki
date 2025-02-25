@@ -11,7 +11,7 @@ Update the `gc_content.py` script to include the following functionalities:
    - A file containing sequences with GC content and length **lower** than your GC and length thresholds.
    - A file containing sequences with GC content and length **higher** than your GC and length thresholds.
    - A file that contains sequences that **do not match** either of the two categories above.
-
+6. **You MUST use the Bio module** in addition to argparse.
 
 Hints:
 
