@@ -2,9 +2,7 @@ This is the most difficult assignment yet. You will have two weeks to work on th
 
 ***
 
-You will be provided with TE annotation files from multiple species' genome assemblies. Create a python script that will:
-1. Import each TE annotation file and convert it to a DataFrame
-
+You will be provided with TE annotation files from multiple species' genome assemblies (/lustre/work/daray/python_course/topic5_pandas)
 Input file format.
 ```
    SW  perc perc perc  query      position in query           matching       repeat              position in  repeat
