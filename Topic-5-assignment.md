@@ -31,8 +31,8 @@ score  div. del. ins.  sequence    begin     end    (left)    repeat         cla
 ```
 2. Replace the column headers provided with these:
 Score	Pct_div	Pct_del	Pct_ins	Query	Start_in_query	End_in_query	(left_in_scaffold)	Orientation	TE_ID	Class/Family	Start_in_TE	End_in_TE	(left_in_TE)	RM_ID
-3. create several new DataFrames consisting of insertion counts and mean divergences summarizing the data for all of them. They will eventually be output as .csv files.
-4. There should be one new .csv file. The final output should be .csv files with this format. Column 1, the species IDs (or filenames), should be in organized alphabetically.
+3. Create several new DataFrames consisting of insertion counts and mean divergences summarizing the data for all of them. They will eventually be output as .csv files.
+4. The final output should be one new .csv file with this format. Column 1, the species IDs (or filenames), should be organized alphabetically.
 
 ![image](https://github.com/user-attachments/assets/d35e2fc0-bc12-4672-8f39-126b4473f945)
 
